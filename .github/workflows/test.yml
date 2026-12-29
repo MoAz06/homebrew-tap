@@ -1,0 +1,22 @@
+name: test
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ${{ matrix.system }}
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        system: [ubuntu-24.04, macos-26, macos-15-intel]
+    steps:
+      # This also puts this repository in place as a tap.
+      - uses: Homebrew/actions/setup-homebrew@main
+      - run: brew install MoAz06/tap/git-dig
+      - run: brew test MoAz06/tap/git-dig
+      - run: brew audit --strict MoAz06/tap/git-dig
+      - run: git dig --version
