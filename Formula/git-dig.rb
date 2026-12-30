@@ -1,24 +1,24 @@
 class GitDig < Formula
   desc "Find out who removed a line of code, and when"
   homepage "https://github.com/MoAz06/git-dig"
-  url "https://github.com/MoAz06/git-dig/releases/download/v0.5.0/git-dig-linux-x86_64.tar.gz"
-  sha256 "723c7d8f1cb4be2fe4ed544fbab9a606a67483c189a70e7deb64137da44c1e6c"
+  url "https://github.com/MoAz06/git-dig/releases/download/v0.6.0/git-dig-linux-x86_64.tar.gz"
+  sha256 "d6bc12c69c47f4ff285c43f7318d8a5978630d528b9f687f4b977d516bbf4bfc"
   license "MIT"
 
   on_macos do
     depends_on macos: :sequoia
 
     on_arm do
-      url "https://github.com/MoAz06/git-dig/releases/download/v0.5.0/git-dig-macos-arm64.tar.gz"
-      sha256 "df98fe9726d83c925e92fe86d3e1e1adcc04976c10478421457b526a9d7a39fe"
+      url "https://github.com/MoAz06/git-dig/releases/download/v0.6.0/git-dig-macos-arm64.tar.gz"
+      sha256 "5e549f2d9bdf0e551b8449b6ae584b0a5c2ae2ca2489a075c62e3f95a19f78b0"
 
       depends_on "fzf"
     end
 
     # Without fzf, because Homebrew would have to compile that on an Intel Mac.
     on_intel do
-      url "https://github.com/MoAz06/git-dig/releases/download/v0.5.0/git-dig-macos-x86_64.tar.gz"
-      sha256 "529cc1462df6219ba2c88a737b51ea3a7de3bf10e189a660e386a9db84b4c38c"
+      url "https://github.com/MoAz06/git-dig/releases/download/v0.6.0/git-dig-macos-x86_64.tar.gz"
+      sha256 "9149998afe2b1b651767c075ecfb380c2eddefac485aa7e3c31b9f6d5961356a"
     end
   end
 
