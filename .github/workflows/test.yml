@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        system: [ubuntu-24.04, macos-26, macos-15-intel]
+        system: [ubuntu-24.04, ubuntu-24.04-arm, macos-26, macos-15-intel]
     steps:
       # This also puts this repository in place as a tap.
       - uses: Homebrew/actions/setup-homebrew@main

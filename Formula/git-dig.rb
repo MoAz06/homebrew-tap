@@ -23,8 +23,12 @@ class GitDig < Formula
   end
 
   on_linux do
-    depends_on arch: :x86_64
     depends_on "fzf"
+
+    on_arm do
+      url "https://github.com/MoAz06/git-dig/releases/download/v0.6.0/git-dig-linux-aarch64.tar.gz"
+      sha256 "6c734b47ddebd193c1548ea75c35ffe0233a49199f5d3b944e72d4d840002d50"
+    end
   end
 
   def install
